@@ -10,7 +10,7 @@
     * Follow TCP Stream
     * Follow HTTP Stream
     * Show Packets
-    * Look For Beacons
+    * [Look For Beacons](https://github.com/RandomLegend3/TigerShark/wiki/menu-option-%2310)
     * Analyze Web Traffic
     * Get WHOIS Data
     * Find TCP Stream Index In Frame
