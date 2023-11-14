@@ -4,7 +4,7 @@
     * [Get PCAP Info](https://github.com/RandomLegend3/TigerShark/wiki/menu-option-%231)
     * Get Protocol Hierarchy Statistics
     * Get Expert Info
-    * Search Protocol
+    * [Search Protocol](https://github.com/RandomLegend3/TigerShark/wiki/menu-option-%234)
     * [Enumerate Hostnames](https://github.com/RandomLegend3/TigerShark/wiki/menu-option-%235)
     * Enumerate Users
     * Follow TCP Stream
