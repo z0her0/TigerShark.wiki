@@ -5,7 +5,7 @@
     * Get Protocol Hierarchy Statistics
     * Get Expert Info
     * Search Protocol
-    * Enumerate Hostnames
+    * [Enumerate Hostnames](https://github.com/RandomLegend3/TigerShark/wiki/menu-option-%235)
     * Enumerate Users
     * Follow TCP Stream
     * Follow HTTP Stream
