@@ -19,7 +19,7 @@
     * Get User Agents
     * Detect Signs of ARP Poisoning
     * [Use Any Display Filter](https://github.com/RandomLegend3/TigerShark/wiki/menu-option-%2318)
-    * Search For Valid Tshark Display Filters
+    * [Search For Valid Tshark Display Filters](https://github.com/RandomLegend3/TigerShark/wiki/menu-option-%2319)
     * View Statistics
     * Lookup DCERPC Abuse Info
     * Clear Screen
