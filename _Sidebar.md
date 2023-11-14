@@ -18,7 +18,7 @@
     * Look For Failed Connection Attempts
     * Get User Agents
     * Detect Signs of ARP Poisoning
-    * Use Any Display Filter
+    * [Use Any Display Filter](https://github.com/RandomLegend3/TigerShark/wiki/menu-option-%2318)
     * Search For Valid Tshark Display Filters
     * View Statistics
     * Lookup DCERPC Abuse Info
