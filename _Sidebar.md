@@ -5,7 +5,8 @@
     * Get Protocol Hierarchy Statistics
     * Get Expert Info
     * Search Protocol
-    * Enumerate Streams
+    * Enumerate Hostnames
+    * Enumerate Users
     * Follow TCP Stream
     * Follow HTTP Stream
     * Show Packets
