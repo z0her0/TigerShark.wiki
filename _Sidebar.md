@@ -12,7 +12,7 @@
     * Show Packets
     * [Look For Beacons](https://github.com/RandomLegend3/TigerShark/wiki/menu-option-%2310)
     * Analyze Web Traffic
-    * Get WHOIS Data
+    * [Get WHOIS Data](https://github.com/RandomLegend3/TigerShark/wiki/menu-option-%2312)
     * Find TCP Stream Index In Frame
     * Search For Domain In DNS
     * Look For Failed Connection Attempts
