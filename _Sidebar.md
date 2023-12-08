@@ -22,7 +22,7 @@
     * [Search For Valid Tshark Display Filters](https://github.com/RandomLegend3/TigerShark/wiki/menu-option-%2319)
     * View Statistics
     * [Follow Flows](https://github.com/z0her0/TigerShark/wiki/menu-option-%2322)
-    * Lookup DCERPC Abuse Info
+    * [Lookup DCERPC Abuse Info](https://github.com/z0her0/TigerShark/wiki/menu-option-%2323)
     * Clear Screen
     * Quit
 
