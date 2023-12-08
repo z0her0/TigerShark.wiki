@@ -6,7 +6,7 @@
     * Get Expert Info
     * [Search Protocol](https://github.com/RandomLegend3/TigerShark/wiki/menu-option-%234)
     * [Enumerate Hostnames](https://github.com/RandomLegend3/TigerShark/wiki/menu-option-%235)
-    * Enumerate Users
+    * [Enumerate Users](https://github.com/z0her0/TigerShark/wiki/menu-option-%236)
     * Follow TCP Stream
     * Follow HTTP Stream
     * Show Packets
