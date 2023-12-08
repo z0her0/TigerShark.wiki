@@ -1,3 +1,3 @@
 `WHOIS`:
 
-![WHOIS](https://github.com/RandomLegend3/TigerShark/blob/35f57927c91847e2fe52b1beb8bf23959583bc5e/images/whois.png)
+![WHOIS](https://github.com/z0her0/TigerShark/blob/0bb7198b887bf01c3c64007b16fa810a7087f8af/images/whoiz.png)
