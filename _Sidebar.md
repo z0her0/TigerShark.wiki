@@ -1,5 +1,3 @@
-* Using TigerShark
-
 * Menu Options
     * [Get PCAP Info](https://github.com/RandomLegend3/TigerShark/wiki/menu-option-%231)
     * Get Protocol Hierarchy Statistics
