@@ -9,3 +9,5 @@ List methods for service:
 Search for the string `zero` to retrieve opnums involved in the Zerologon attack:
 ![search](https://github.com/z0her0/TigerShark/blob/dfc735d99a3e8dcae09be39cf27f03aa782b592a/images/menu23_search.png)
 
+If you know the service name and opnum you want information on:
+![service]()
