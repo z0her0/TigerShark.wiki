@@ -1,7 +1,7 @@
 Welcome to the TigerShark wiki!
 
 ## Menu Options
-- `Get PCAP Info`: This feature provides a comprehensive summary of the capture file's contents. This initial assessment includes details such as the duration of capture, packet counts, and start and end date. This information sets the foundation for any in-depth network analysis. This is always the first thing I check.
+- `Get PCAP Info`: This feature provides a summary of the capture file's contents. This initial assessment includes details such as the duration of capture, packet counts, and start and end date. This information sets the foundation for any in-depth network analysis. This is always the first thing I check.
 - `Get Protocol Hierarchy Statistics`: This feature delivers a detailed breakdown of protocol usage within a PCAP file. This is invaluable for quickly spotting unusual protocol distributions. By presenting a hierarchical view of protocol interactions, it aids in identifying anomalies and prioritizing areas for deeper forensic investigation. This is always the second thing I check.
 - `Get Expert Info`: This extracts and presents 'expert chat' messages from pcap files. These messages highlight potential issues and anomalies in the network traffic, such as malformed packets, unusual transmissions, or potential security flags. This feature provides a streamlined way to access these insights, helping incident responders quickly identify and focus on potential areas of concern within the PCAP. This is always the third thing I check.
 - `Search Protocol`: Enables detailed investigation into specific protocols within pcap files, for targeted analysis in incident response scenarios.
